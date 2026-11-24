@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and sessions
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.session
+*.session-journal
+
+# Environment variables
+.env
+
+# Clean source backup (never push original clean source if encrypted)
+src_original_backup/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Obfuscation scripts
+obfuscator.py
+encrypt_repo.py
